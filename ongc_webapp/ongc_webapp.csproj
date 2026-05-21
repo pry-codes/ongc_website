@@ -151,7 +151,7 @@
     <Content Include="employee.jpg" />
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
-    <Content Include="Indexing.aspx" />
+    <Content Include="Filter.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="ongclogo.png" />
     <Content Include="Scripts\bootstrap.bundle.js" />
@@ -182,6 +182,7 @@
     <Content Include="Content\bootstrap-grid.rtl.css.map" />
     <Content Include="Content\bootstrap-grid.min.css.map" />
     <Content Include="Content\bootstrap-grid.css.map" />
+    <Content Include="UploadAsset.aspx" />
     <None Include="Scripts\jquery-3.7.0.intellisense.js" />
     <Content Include="Scripts\jquery-3.7.0.js" />
     <Content Include="Scripts\jquery-3.7.0.min.js" />
@@ -245,12 +246,12 @@
     <Compile Include="Default.aspx.designer.cs">
       <DependentUpon>Default.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Indexing.aspx.cs">
-      <DependentUpon>Indexing.aspx</DependentUpon>
+    <Compile Include="Filter.aspx.cs">
+      <DependentUpon>Filter.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Indexing.aspx.designer.cs">
-      <DependentUpon>Indexing.aspx</DependentUpon>
+    <Compile Include="Filter.aspx.designer.cs">
+      <DependentUpon>Filter.aspx</DependentUpon>
     </Compile>
     <Compile Include="Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>
@@ -273,6 +274,13 @@
     </Compile>
     <Compile Include="ViewSwitcher.ascx.designer.cs">
       <DependentUpon>ViewSwitcher.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UploadAsset.aspx.cs">
+      <DependentUpon>UploadAsset.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UploadAsset.aspx.designer.cs">
+      <DependentUpon>UploadAsset.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>

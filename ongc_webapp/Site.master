@@ -1,5 +1,4 @@
-<%@ Master Language="C#" AutoEventWireup="true" %>
-<script runat="server">
+<%@ Master Language="C#" AutoEventWireup="true" %><script runat="server">
     protected void lnkLogOut_Click(object sender, EventArgs e)
     {
         // 1. Clear out all active session data
@@ -15,8 +14,7 @@
         
         // 3. Force redirect the user back to the clean Login wall
         Response.Redirect("Login.aspx", true);
-    }
-</script><!DOCTYPE html><html lang="en"><head runat="server">
+    }</script><!DOCTYPE html><html lang="en"><head runat="server">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title><%: Page.Title %> - ONGC Portal</title>
@@ -133,15 +131,15 @@
                     <ul class="foundation-nav-list">
                         <li class="foundation-nav-item"><a href="Dashboard.aspx">Home</a></li>
                         <li class="foundation-nav-item"><a href="About.aspx">About Us</a></li>
-                        <li class="foundation-nav-item"><a href="Indexing.aspx">Document Search</a></li>
-                        <li class="foundation-nav-item"><a href="#">Action Plan</a></li>
+                        <li class="foundation-nav-item"><a href="Filter.aspx">Document Search</a></li>
+                        <li class="foundation-nav-item"><a href="UploadAsset.aspx">Document Upload</a></li>
                         <li class="foundation-nav-item"><a href="#">Contact Us</a></li>
                         <li class="foundation-nav-item">
-                            <asp:LinkButton ID="lnkLogOut" runat="server" OnClick="lnkLogOut_Click" CssClass="logout-btn-link" style="font-weight: 700; color: #b00c24;">Log Out</asp:LinkButton>
+                            <asp:LinkButton ID="lnkLogOut" runat="server" OnClick="lnkLogOut_Click" CssClass="logout-btn-link" style="font-weight: 500; color: #7a0616;">Log Out</asp:LinkButton>
                         </li>
                     </ul>
 
-                    <a href="Indexing.aspx" class="nav-search-link ms-4">
+                    <a href="Filter.aspx" class="nav-search-link ms-4">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                         </svg>
